@@ -1,71 +1,89 @@
-Digital Store – Projeto Final Front-end
+# Digital Store – E-commerce Front-end
 
-Aplicação web desenvolvida em React como projeto final do curso de Front-end.
-O objetivo foi construir uma loja virtual seguindo os requisitos mínimos da documentação oficial e o design proposto no Figma.
+Aplicação web de uma loja virtual desenvolvida com React, como parte de um projeto prático de Front-end. O projeto tem como proposta criar uma experiência de navegação moderna e responsiva, seguindo referências visuais elaboradas no Figma.
 
-Tecnologias Utilizadas
--React
--React Router DOM
--Tailwind CSS
--JavaScript (ES6+)
--Vite
+## Tecnologias
 
- Funcionalidades Implementadas
-.Página Inicial (Home)
-Banner principal
-Coleções em destaque
-Seção promocional
-Produtos em alta
-Layout responsivo
+- **React** – Construção da interface e componentes.
+- **React Router DOM** – Gerenciamento de rotas e navegação.
+- **Tailwind CSS** – Estilização e responsividade.
+- **JavaScript (ES6+)** – Lógica e interatividade.
+- **Vite** – Ambiente de desenvolvimento e build.
 
-.Página de Listagem de Produtos
-Grid de produtos
-Sidebar de filtros
-Botão de ordenação (visual)
-Sidebar responsiva (mobile com overlay)
-Layout adaptável para diferentes telas
+## Funcionalidades
 
-.Página de Visualização do Produto
-Imagem do produto
-Nome e categoria
-Preço e preço promocional
-Botão de compra
-Navegação dinâmica por ID (/products/:id)
-Scroll automático ao mudar de rota
+### Página inicial
+- Banner principal de destaque.
+- Apresentação de coleções e categorias.
+- Seção de ofertas e promoções.
+- Vitrine de produtos em destaque.
+- Interface adaptável a diferentes dispositivos.
 
-.Responsividade
-A aplicação foi desenvolvida com foco em:
-Mobile First
-Layout adaptável (Mobile, Tablet e Desktop)
-Sidebar dinâmica no mobile
-Grid responsivo de produtos
+### Catálogo de produtos
+- Exibição de produtos em formato de grid.
+- Barra lateral com opções de filtros.
+- Opção de ordenação dos produtos.
+- Menu lateral adaptado para dispositivos móveis, com sobreposição de tela.
 
-Como Rodar o Projeto
-1️⃣ Clone o repositório
-git clone https://github.com/seu-usuario/seu-repositorio.git
+### Detalhes do produto
+- Exibição de imagens e informações dos produtos.
+- Nome, categoria e descrição comercial.
+- Apresentação de preços e valores promocionais.
+- Botão de compra.
+- Navegação dinâmica por identificador do produto (`/products/:id`).
+- Rolagem automática ao navegar entre páginas.
 
-2️⃣ Acesse a pasta do projeto
-cd nome-do-projeto
+## Responsividade
 
-3️⃣ Instale as dependências
+A interface foi desenvolvida seguindo uma abordagem Mobile First, proporcionando uma experiência consistente em diferentes tamanhos de tela.
+
+- Layout adaptável para smartphones, tablets e desktops.
+- Grid de produtos responsivo.
+- Sidebar com comportamento dinâmico em dispositivos móveis.
+- Elementos de navegação adaptados para telas menores.
+
+## Como executar localmente
+
+**1. Clone o repositório**
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+**2. Acesse o diretório**
+
+```bash
+cd projeto-digital-store
+```
+
+**3. Instale as dependências**
+
+```bash
 npm install
+```
 
-4️⃣ Rode o projeto
+**4. Inicie o servidor de desenvolvimento**
+
+```bash
 npm run dev
+```
 
+A aplicação estará disponível em:
 
-O projeto estará disponível em:
+`http://localhost:5173`
 
-http://localhost:5173
+## Conceitos aplicados
 
+Durante o desenvolvimento, foram trabalhados conceitos importantes do desenvolvimento Front-end:
 
-.Integrantes
-João Henrique
+- Arquitetura baseada em componentes.
+- Utilização de React Hooks.
+- Gerenciamento de rotas.
+- Organização e reutilização de código.
+- Construção de interfaces responsivas.
+- Implementação de layouts com Tailwind CSS.
 
-.Considerações Finais
-Este projeto foi desenvolvido aplicando:
-Componentização com React
-Gerenciamento de estado com Hooks
-Boas práticas de organização
-Estruturação de layout responsivo
-Fidelidade ao design proposto
+## Créditos
+
+**Integrante:** Felipe Iure
+
